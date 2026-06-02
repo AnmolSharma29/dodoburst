@@ -6,8 +6,8 @@ export const SITE = {
   phoneDisplay: "+91 95401 84476",
   phoneTel: "+919540184476",
   email: "contact@dodoburst.in",
-  instagram: "https://www.instagram.com/dodobrust",
-  instagramHandle: "@dodobrust",
+  instagram: "https://www.instagram.com/dodobrust.in",
+  instagramHandle: "@dodobrust.in",
   address: "Sector 110, Gurugram, Haryana",
   addressShort: "Sector 110, Gurugram",
 };
